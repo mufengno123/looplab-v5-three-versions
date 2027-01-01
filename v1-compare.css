@@ -4,9 +4,13 @@ header a:first-child:hover,footer a:hover{text-decoration:underline;text-underli
 .opening{margin:42px 0 28px}
 .opening p{max-width:29em}
 h1{font-size:clamp(40px,3.65vw,68px)}
-.pairing{display:flex;align-items:baseline;gap:1em 2.2em;flex-wrap:wrap;padding:15px 22px;background:#e8f8ac;border-left:4px solid #161a11;margin-bottom:13px}
+.pairing{display:flex;align-items:center;gap:12px 2vw;flex-wrap:wrap;padding:12px 20px;background:#e8f8ac;border-left:4px solid #161a11;margin-bottom:13px}
 .pairing b{font-weight:500;font-size:clamp(17px,1.4vw,22px)}
 .pairing span{font-size:15px}
+.service-preview{display:flex;align-items:center;gap:12px;margin-left:auto;font-size:15px;font-weight:500}
+.service-preview img{width:96px;height:auto;border-radius:3px}
+.service-preview:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1180px){.pairing{display:grid;grid-template-columns:1fr auto;gap:3px 14px}.service-preview{grid-column:2;grid-row:1/3}}
 @media(min-width:951px){.versions{row-gap:0}}
 article{display:grid;grid-row:span 7;grid-template-rows:subgrid}
 article h2{margin:24px 0 15px;font-size:clamp(20px,1.6vw,28px)}
@@ -36,7 +40,8 @@ footer{margin-top:54px}
 @media(max-width:950px){
  article{display:flex}
  .opening p{max-width:none}
- .pairing{padding:13px 15px;gap:7px;margin-bottom:24px}
+ .pairing{display:flex;flex-direction:column;align-items:start;padding:13px 15px;gap:7px;margin-bottom:24px}
+ .service-preview{margin:5px 0 0}
  .versions{gap:30px}
  article+article{border-top:1px solid #15181244;padding-top:30px}
  article h2{margin-top:0;font-size:22px}

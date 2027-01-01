@@ -65,10 +65,10 @@
 .service small{color:var(--lime)}
 .panel{position:relative;aspect-ratio:9/16;border-radius:8px;overflow:hidden;background:#1d201a;box-shadow:0 0 0 1px #ffffff3b;transition:box-shadow .22s}
 .column[data-slot="front"] .panel{box-shadow:0 0 0 2px var(--lime)}
-.film-name{display:block;width:100%;line-height:1.18;padding-top:13px}
+.film-name{position:relative;display:block;width:100%;line-height:1.18;padding-top:13px}
 .film-name b{display:block;font-size:clamp(16px,1.32vw,22px);letter-spacing:-.03em}
 .film-name>span:last-child{font-size:clamp(13px,1vw,16px);color:var(--sub);display:block;margin-top:5px}
-.open-icon{width:39px;height:39px;right:10px;bottom:calc(1.18 * (clamp(16px,1.32vw,22px) + clamp(13px,1vw,16px)) + 29px);justify-content:center}
+.open-icon{width:39px;height:39px;right:10px;bottom:calc(100% + 10px);justify-content:center}
 .film-name:hover b{color:var(--lime)}
 .rev-b .strip{border:none;padding:0;gap:18px;margin-top:24px}
 .track{height:2px;flex:1;background:#fff3}
@@ -127,29 +127,29 @@
 .rev-b .clients .eyebrow{width:auto}
 .rev-b .clients .wrap>div+div{grid-template-columns:repeat(10,1fr);gap:2.3%}
 .rev-b .clients img{height:min(2.4vw,41px)}
-.rev-b .capability{padding-block:clamp(35px,3.2vw,68px)}
-.rev-b .capability h2{font-size:clamp(38px,3.6vw,65px)}
-.rev-b .capability .eyebrow{margin-bottom:15px}
-.rev-b .offers{margin-top:2.3vw;font-size:clamp(15px,1.1vw,19px)}
-.rev-b .offers article{border-top:1px solid var(--line);padding-top:1.15em;grid-template-rows:subgrid;grid-row:span 5}
-.rev-b .offers h3{display:flex;align-items:center;gap:.48em;font-size:clamp(30px,2.6vw,50px);margin:0 0 .4em}
-.rev-b .offers small{color:var(--lime);font-size:.4em}
-.rev-b .offers p{margin-bottom:1em}
-.rev-b .short-intro,.rev-b .offers details p:first-of-type{display:none}
-.rev-b .offers .sample{margin-bottom:.95em}
-.rev-b .mini-gallery{display:flex;gap:4px;margin-bottom:.7em;aspect-ratio:2.55;overflow:hidden;border-radius:4px}
-.rev-b .mini-gallery .frame{height:100%;flex:1;margin:0;border-radius:0}
-.rev-b .mini-gallery .frame img{object-position:50% 37%}
-.rev-b .mini-gallery .tri{position:absolute;bottom:8px;right:8px;width:28px;height:28px;color:white;background:#0a0f08b3;border-radius:50%}
-.rev-b .mini-gallery .tri:before{border-width:5px 0 5px 8px}
-.rev-b .mini-gallery button:hover .tri{background:var(--lime);color:var(--type)}
-.rev-b .example-caption{display:grid;gap:2px}
-.rev-b .example-caption>span{color:var(--sub);font-size:.93em}
-.rev-b .example-caption:hover b{color:var(--lime)}
-.rev-b .sample b{font-size:1.12em}
-.rev-b .offers details{border-block:1px solid var(--line);margin-bottom:.65em}
-.rev-b .offers summary{padding:.55em 0}
-.rev-b .offers .link{border:none;color:var(--lime);padding-top:4px}
+.ink .capability{padding-block:clamp(35px,3.2vw,68px)}
+.ink .capability h2{font-size:clamp(38px,3.6vw,65px)}
+.ink .capability .eyebrow{margin-bottom:15px}
+.capability .offers{margin-top:2.3vw;font-size:clamp(15px,1.1vw,19px)}
+.capability .offers article{border-top:1px solid var(--line);padding-top:1.15em;grid-template-rows:subgrid;grid-row:span 5}
+.capability .offers h3{display:flex;align-items:center;gap:.48em;font-size:clamp(30px,2.6vw,50px);margin:0 0 .4em}
+.capability .offers small{color:var(--lime);font-size:.4em}
+.capability .offers p{margin-bottom:1em}
+.capability .short-intro,.capability .offers details p:first-of-type{display:none}
+.capability .offers .sample{margin-bottom:.95em}
+.capability .mini-gallery{display:flex;gap:4px;margin-bottom:.7em;aspect-ratio:2.55;overflow:hidden;border-radius:4px}
+.capability .mini-gallery .frame{height:100%;flex:1;margin:0;border-radius:0}
+.capability .mini-gallery .frame img{object-position:50% 37%}
+.capability .mini-gallery .tri{position:absolute;bottom:8px;right:8px;width:28px;height:28px;color:white;background:#0a0f08b3;border-radius:50%}
+.capability .mini-gallery .tri:before{border-width:5px 0 5px 8px}
+.capability .mini-gallery button:hover .tri{background:var(--lime);color:var(--type)}
+.capability .example-caption{display:grid;gap:2px}
+.capability .example-caption>span{color:var(--sub);font-size:.93em}
+.capability .example-caption:hover b{color:var(--lime)}
+.capability .sample b{font-size:1.12em}
+.capability .offers details{border-block:1px solid var(--line);margin-bottom:.65em}
+.capability .offers summary{padding:.55em 0}
+.capability .offers .link{border:none;color:var(--lime);padding-top:4px}
 .rev-b #work{border-top:1px solid var(--line)}
 
 /* Method followed by three additional examples */
@@ -206,6 +206,9 @@
   .rev-b .clients{padding:28px 0}
   .rev-b .clients .wrap>div+div{grid-template-columns:repeat(5,1fr);gap:15px 4%}
   .rev-b .clients img{height:32px}
+  .rev-a .capability .offers{margin-top:24px;gap:28px}
+  .rev-a .capability .offers article{display:flex;align-items:stretch}
+  .rev-a .capability .mini-gallery{aspect-ratio:2.25}
   .rev-b .offers{margin-top:24px;gap:24px}
   .rev-b .offers article{display:grid;grid-row:auto;grid-template-columns:60% 36%;grid-template-rows:auto;gap:0 4%}
   .rev-b .offers article>:not(.sample){grid-column:1}
@@ -246,7 +249,7 @@
   .film-name{padding-top:10px}
   .film-name b{font-size:clamp(12px,3.35vw,17px);letter-spacing:-.04em}
   .film-name>span:last-child{font-size:clamp(11px,2.86vw,14px);letter-spacing:-.025em}
-  .open-icon{width:30px;height:30px;right:6px;bottom:calc(1.18 * (clamp(12px,3.35vw,17px) + clamp(11px,2.86vw,14px)) + 22px)}
+  .open-icon{width:30px;height:30px;right:6px;bottom:calc(100% + 6px)}
   .rev-b .strip{margin-top:13px}
   .now{margin-bottom:11px}
   .film-play{right:10px}
@@ -271,8 +274,12 @@
   .rev-b .clients .eyebrow{margin-bottom:14px}
   .rev-b .clients{padding:22px 0}
   .rev-b .clients img{height:22px}
-  .rev-b .capability h2{font-size:clamp(31px,8.3vw,44px)}
-  .rev-b .capability{padding-block:24px}
+  .rev-b #watch{gap:6px;white-space:nowrap}
+  .rev-b #watch small{display:inline;letter-spacing:.02em}
+  .rev-a .capability .offers h3{font-size:clamp(26px,7vw,33px)}
+  .rev-a .capability .offers summary{padding:.8em 0}
+  .ink .capability h2{font-size:clamp(31px,8.3vw,44px)}
+  .ink .capability{padding-block:24px}
   .rev-b .offers{gap:12px;margin-top:20px}
   .rev-b .offers article{padding-top:15px;grid-template-columns:64% 32%}
   .rev-b .offers h3{font-size:clamp(22px,6vw,33px)}
